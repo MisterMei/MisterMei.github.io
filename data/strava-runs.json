@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T01:00:12.613Z",
+  "lastUpdated": "2026-12-02T01:10:32.435Z",
   "totals": {
     "allTime": {
       "count": 433,
@@ -8,10 +8,10 @@
       "elevation": 63682.10000000001
     },
     "thisYear": {
-      "count": 210,
-      "distance": 3192.886000000002,
-      "time": 1102839,
-      "elevation": 30698.9
+      "count": 209,
+      "distance": 3179.599600000002,
+      "time": 1097397,
+      "elevation": 30350.2
     },
     "thisMonth": {
       "count": 20,
@@ -20,10 +20,10 @@
       "elevation": 2462.3
     },
     "thisWeek": {
-      "count": 5,
-      "distance": 56.1251,
-      "time": 19930,
-      "elevation": 574
+      "count": 4,
+      "distance": 44.0221,
+      "time": 15716,
+      "elevation": 446
     }
   },
   "recentRuns": [
@@ -38,7 +38,7 @@
       "averageHeartRate": 166.5,
       "maxHeartRate": 186,
       "calories": null,
-      "kudos": 0,
+      "kudos": 1,
       "map": {
         "id": "a21180899902",
         "summary_polyline": "by|lEgmsy[|AJn@N`BNVDNJRDJFDHMlAG|AIlAKx@Ap@SnBAr@C^Q|AGfAGLOFQESS_@Sy@i@WWMOqAiA_BcBGESG_AKO?{@Gy@He@EYEMEe@C_@IaAO[K[AM@k@EOEoAQ}@Uw@[sAYk@@a@Hi@jAQTKDO@eBYUDa@?a@CsBYc@Cu@OyAOqAUWSO]Y[CUBOHSrAgARc@ZiD@u@^_ECOIEw@IW?c@Dq@PwAh@q@b@_BvAc@TSVaAv@QROF_@ZiA~@a@TQV@RPXb@`AdBhDPXd@`AR\\L`@RVFV^r@`@bA\\d@f@dAHHHBAB@BLXXXPf@HFDHH\\Pf@Bb@QfG?j@Fr@Jh@Rd@Zh@RTDJZf@h@j@^VVDBHlAh@t@f@nCzCxAjB`@b@d@ZnAfAl@`@bAz@TVdAv@p@n@fAp@ZJd@JhAD`A?ZD|@?~@LZCn@DTHv@LTJ|@Rh@R\\Ft@X{@YEK@IDCB@AHOHUK_AYSIgAYG?MEWCkBIq@AU@g@C}@AaAEg@GYIu@]a@[_ByAKEe@c@IK]Ug@c@WOUUMGUSKEaA}@KG_@m@m@o@{@mAkAqA_@[u@e@WIa@Sa@M{@k@KMa@m@GQo@aAKUSi@OmA?k@FaAA[L{CEe@UgA?GF[K{@GKIGu@GKEY]e@w@e@cAa@kAuAoC_@cAeBgD]k@KYOQGK?KBIp@q@rC}Bx@y@`@U`ByAf@WLMTKpCy@n@A\\@\\JDJ?^YdEAr@SdCK`@QVYRyArAc@\\_@Tq@j@aAn@kB~AKBICGGc@aAq@iAYs@GCQg@o@oAYs@HUbAaAfA{@h@YtAoA`@UVYz@u@TKn@i@\\MhBe@PCdAAVFFFHLHBH?PIxAFNBfBLND~Dh@t@\\b@JZNbBTp@F^?LHFBt@DVH\\E`AJ\\JJJNBNAXIR?|@FpAP^@t@Rd@DhARf@DJFBPIx@@^I~AGh@GLGDg@A]G{BWOEc@?SGiAImAYm@GIKCa@Bm@Hq@F[@UFe@HOBANBb@MNAf@@vCZj@PbAH|@NZ@HH?b@KnA?XIZItAKJI@c@GM?}@Og@COCOIqAI"
