@@ -1,32 +1,75 @@
 {
-  "lastUpdated": "2026-12-08T01:14:55.563Z",
+  "lastUpdated": "2026-12-08T17:39:20.589Z",
   "totals": {
     "allTime": {
-      "count": 435,
-      "distance": 6292.301900000005,
-      "time": 2173437,
-      "elevation": 64238.10000000001
+      "count": 436,
+      "distance": 6302.354400000005,
+      "time": 2177120,
+      "elevation": 64411.10000000001
     },
     "thisYear": {
-      "count": 208,
-      "distance": 3185.8349000000017,
-      "time": 1099774,
-      "elevation": 30272.199999999997
+      "count": 209,
+      "distance": 3195.8874000000014,
+      "time": 1103457,
+      "elevation": 30445.199999999997
     },
     "thisMonth": {
-      "count": 18,
-      "distance": 265.31329999999997,
-      "time": 94622,
-      "elevation": 2525.2
+      "count": 19,
+      "distance": 275.3658,
+      "time": 98305,
+      "elevation": 2698.2
     },
     "thisWeek": {
-      "count": 2,
-      "distance": 54.035,
-      "time": 18778,
-      "elevation": 556
+      "count": 3,
+      "distance": 64.0875,
+      "time": 22461,
+      "elevation": 729
     }
   },
   "recentRuns": [
+    {
+      "id": 21265566340,
+      "name": "Morning Run",
+      "date": "2026-12-07T20:15:45Z",
+      "distance": 10.05,
+      "time": 3683,
+      "pace": 366.37652325292214,
+      "elevation": 173,
+      "averageHeartRate": 155.2,
+      "maxHeartRate": 175,
+      "calories": null,
+      "kudos": 0,
+      "map": {
+        "id": "a21265566340",
+        "summary_polyline": "`u|lE}msy[b@AVHN?TDdABz@F^J`@BjBXf@NFH@JANE\\KtAAXIv@k@bJMv@EhAEZKHI@KC_Ag@{@k@c@i@]SgAiAe@a@a@g@QGQA_@I]E_ACQBw@Bi@Cg@MS?q@IuA[oAGi@ISIUC}@Wq@MWK{A]o@DWJOb@Yh@WPW@c@G]KOA}@F]Ca@ESI_@EQIWCS@iDe@w@GOEOM_@s@MKCK?ML_@XSt@m@PYDOJ}@FsAJo@@m@HaA@a@LkAAMIGiAKc@BeCt@y@h@e@^OPMFWVKTYHIL}@t@iDlC_@TIVDLV`@FPl@fA`CzE`@p@HVPX`@bADTZ`@@FLVNRxAvCf@v@FRNNDRDf@C`@AhAOrDHdAPp@LZZf@Z`@@Fn@`Ap@h@XHb@Xt@Z|@p@p@r@zBtCPLX`@NJNPtBfB`@Rb@d@`A|@ZPf@^bA|@t@d@LDpATlBBn@Fd@A~@HV?~@DJDp@L\\JlAXxAb@TJ}@UAMBIDCEH@EAD?CBAAAAFECCI@OHUJEDFCDEDEd@GFMBcA]{@Q}@Ym@AUCeAA{COmAC_@EcA[s@a@_A}@y@m@GIWUsAgAo@a@e@a@_@_@s@i@}@kAm@o@KQmA}Ak@i@}Ay@aAa@o@a@o@_AMY_@o@a@}@SmA?a@@UB}AJ_DE_@Oo@CWMSSk@WWM][USc@i@y@K[o@gAc@iAG_@CC@?g@w@a@{@uBcEgAaCyBaECKOWIY@m@R{AFaBDQJiBRqB@k@Ea@@a@HuAJq@@y@Le@@EKKHg@FoABBGz@?HB@ZLh@D`@LxAJHDNTJBJHLDbCX`BXp@FN?v@PvANpARH?JEH??ADCX@hDb@VAlATJ@PAb@Dl@Jh@D^B^E^D\\_@zAsARWDYFIL@JLHB^Hb@Bx@RH?LIP?DFBRAr@@NNf@HHDVl@pALRLLN@RAVBZFbD`@BHBVFBf@D^HdCZp@DfFp@n@BpBNLBJFFXAh@Gf@Ad@KfAHl@AVWxBCHIF_@?kBSSGa@GmBO_Ca@k@C{@Q{@KU?_@IPBHCb@FGBKXGDS@"
+      },
+      "dateLocal": "2026-12-08T07:15:45Z",
+      "timezone": "(GMT+10:00) Australia/Sydney",
+      "elapsedTime": 3752,
+      "averageSpeed": 9.82,
+      "maxSpeed": 15.34,
+      "elevationDetail": {
+        "gain": 173,
+        "loss": 0,
+        "high": 175,
+        "low": 121
+      },
+      "performance": {
+        "averageCadence": 92.5,
+        "sufferScore": 85
+      },
+      "workout": {
+        "workoutType": 0,
+        "description": null,
+        "commute": false,
+        "trainer": false
+      },
+      "social": {
+        "comments": 0,
+        "achievements": 2,
+        "prCount": 1
+      }
+    },
     {
       "id": 21243734797,
       "name": "12th run 2026, still see cramps, but happy anyways",
