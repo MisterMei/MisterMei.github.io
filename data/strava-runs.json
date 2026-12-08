@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T06:11:25.866Z",
+  "lastUpdated": "2026-12-08T01:14:55.563Z",
   "totals": {
     "allTime": {
       "count": 435,
@@ -14,16 +14,16 @@
       "elevation": 30272.199999999997
     },
     "thisMonth": {
-      "count": 19,
-      "distance": 277.60979999999995,
-      "time": 98723,
-      "elevation": 2646
+      "count": 18,
+      "distance": 265.31329999999997,
+      "time": 94622,
+      "elevation": 2525.2
     },
     "thisWeek": {
-      "count": 3,
-      "distance": 64.2457,
-      "time": 22091,
-      "elevation": 706
+      "count": 2,
+      "distance": 54.035,
+      "time": 18778,
+      "elevation": 556
     }
   },
   "recentRuns": [
@@ -38,7 +38,7 @@
       "averageHeartRate": 162.3,
       "maxHeartRate": 189,
       "calories": null,
-      "kudos": 1,
+      "kudos": 2,
       "map": {
         "id": "a21243734797",
         "summary_polyline": "h{mhFm|_yZ{@oAQoAJeAjA{@l@EfAd@D[qQcLgh@{RiA_AmZ}`@iEqDiBk@cDKgNjBsCJ}A]wIuEaCq@gBC_Ix@sCUeCyA{FwG_EuBmDYiOPmB[yQaIwx@_i@m]cJmEVwc@fPsBfCaOr\\aChD_wA~b@wBrBqCnGaBzB}RrOcCjAeGnAoAhAsBIeKv@yB[iYgO}DmC_CgDwIcViBwB_n@iUyHqBcBiAgHsCwAyBaAsDe@wDG_Ga@uFqFcMkQ{e@gJ{AkGjCgEg@wCmHqCyCMaAb@eAK}@RiA{DuCsAfDmA~@s@i@Ki@QzA[AIw@SIs@fBaAoB{@~AuCz@qAMgAgA_@kB?eAd@eAz@[vAX~@fAZjABvCp@S|@aB~@jBRCd@cB\\`ARHZkB]iDuAyD_AoGqE{DWiCiCu@cHWg@YOkBv@sFQmCmAsED]h@QSwAcAqEgBwDg@w@}BiA]wAg@QZ}Fq@aCnCeDzJsI?{AkBqHPmEh@LXhFf@R|BgDnGmFdCwDbImFnA_BnEiDdKsEjGqGvGoIhPac@CkBjAm@`ByDb[oy@`@_CXiC~B{BlCwGnG{IrB_EXuDhAmCl@wCnA{@pGiRqA{A[oBpAcFJ_DeB]i@Z}@_AmDe@u@hKc@b@{AP_BQj@IBsBO|ByHDw@}@w@}Cm@lHDlDlBgE|CM~Fx@zDg@rA`@fAbAx@nBPdCbAl@WzAyCvIiAh@m@xCkAhCU|DeC~EmGxI{BvFwC|Cc@jFu[~y@uAdDkAj@E`C_ItSyEzM_HvIqGrGwKzEeDfCgBzBaGpDmExFeG|EyBbDk@U]oFa@KKrEhBhHBpAkO~Nh@zCYrFb@Hb@zAvChBfBzDjAtEPdBo@f@tA~ENhC{@hGNxA`Gr@jAKxCv@Mz@PbA|ErE|@`GvAhEXdDIASbBW@]eAa@vA[Jy@kB_AbBwCv@wAUaAmA[{A@iAj@kAz@UfBj@~@fB@vBs@pAhBq@fAcBv@pBPCb@_B`@|@TDVeB]mDwAaE_AcGkEyDW{@?sAkCo@{@JqGw@OqBx@uFSuCmAkEB[d@YMoAaAoEyBqEkC}Ai@kB_@ETuFk@wCjC_D`K_JAeAoBoIPuCR[VRZfF`@DrBwClGgF`EqFrGgEvBeCvDkClJaEhGgGbH}IfPic@CiBrAy@`^y~@p@_GfCeCvCiH`FuGtCmFXyDtAoD^sB~AsAzAwFbDuIkAcB[oBvA_GDiC"
