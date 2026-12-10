@@ -1,32 +1,64 @@
 {
-  "lastUpdated": "2026-12-09T19:56:52.691Z",
+  "lastUpdated": "2026-12-10T12:58:01.799Z",
   "totals": {
     "allTime": {
-      "count": 436,
-      "distance": 6302.354400000005,
-      "time": 2177120,
-      "elevation": 64411.10000000001
+      "count": 437,
+      "distance": 6312.923500000005,
+      "time": 2180558,
+      "elevation": 64540.10000000001
     },
     "thisYear": {
       "count": 208,
-      "distance": 3182.2636000000016,
-      "time": 1098843,
-      "elevation": 30265.199999999997
+      "distance": 3182.8124000000016,
+      "time": 1099368,
+      "elevation": 30383.199999999997
     },
     "thisMonth": {
-      "count": 19,
-      "distance": 275.3658,
-      "time": 98305,
-      "elevation": 2698.2
+      "count": 20,
+      "distance": 285.93489999999997,
+      "time": 101743,
+      "elevation": 2827.2
     },
     "thisWeek": {
-      "count": 3,
-      "distance": 64.0875,
-      "time": 22461,
-      "elevation": 729
+      "count": 4,
+      "distance": 74.6566,
+      "time": 25899,
+      "elevation": 858
     }
   },
   "recentRuns": [
+    {
+      "id": 21290391223,
+      "name": "Morning Run",
+      "date": "2026-12-09T20:04:02Z",
+      "distance": 10.57,
+      "time": 3438,
+      "pace": 325.2878674626978,
+      "elevation": 129,
+      "averageHeartRate": 170,
+      "maxHeartRate": 182,
+      "calories": null,
+      "kudos": 2,
+      "map": {
+        "id": "a21290391223",
+        "summary_polyline": "~q|lEwnsy[f@DZHt@BfCXl@Bf@Jd@FdBNn@PJFDLAVKbAK`BEZIrA?d@YzDW|B?XEn@GHIFE?OGYWwAu@YUMOWSs@m@}A}AKOMGaBOo@AUBqAAaAUkAKeAUm@?a@Cu@O{Bq@yBi@iANGFMf@Yb@[PM@_BWWB{@AwAYQ?QEWAsDi@g@CWKOOKYKSOOAKPULID_@r@k@NSDSLqABw@JiABo@Fg@NoBAOGGmAKYBoCz@oA|@W\\uA~@mAhAWXsBzAk@\\KLALFV|@|AfAvB\\~@fBhDPl@`@dAp@~@d@~@pBbDBPFr@KdC@j@IhB@r@Jn@Xt@x@pAd@l@x@l@v@XRPj@TJLZLvCfDXd@z@dAx@l@TZLFv@p@tAdAl@j@vAbARTbAr@f@PbARtCLpAAVFn@Al@FhD|@b@PnA\\A@cBc@qBo@q@Ow@Ia@?_AKQ@o@Gu@?cAGu@Cq@Kk@Y{AgAmD{C]SqC_Cs@aAy@}@_@k@{AcBa@WcAg@MIa@KOM_@S]WkBcDWcAEaAPuGA_@WkASYI[QUOIGQUQKMk@cAg@kAi@_A]_ACUa@k@uAgCg@mAq@oAu@eBIM_BcDSYSk@G[c@y@Y[y@_BiBoCmCmDsAoBk@m@KU_@o@w@}@u@iAOQUa@y@}@OKkAo@a@O}@QoCu@g@IoBk@{@SWK_Ce@w@WYO_@Am@K}@Go@Om@Ss@KWI`B^|@Td@Ht@Bt@JNFd@Fp@VjGxAh@R`ANJFh@J^NrBj@p@VTNpAjAx@fAfAbBd@h@rBvCvAjB~AxBZ^n@bAX\\\\h@`@~@X^\\j@Ll@Th@JN`@~@x@~AHCb@]f@k@`Aq@`BsAz@i@x@s@r@g@dAm@\\It@Yp@Mp@EdAFPGHGH?PDNJ\\HnD^HBj@Fp@NjBVZ?rARX?lAVj@DtCd@"
+      },
+      "dateLocal": "2026-12-10T07:04:02Z",
+      "timezone": "(GMT+10:00) Australia/Sydney",
+      "elapsedTime": 3445,
+      "averageSpeed": 11.07,
+      "maxSpeed": 15.41,
+      "elevationDetail": {
+        "gain": 129,
+        "loss": 0,
+        "high": 175,
+        "low": 131
+      },
+      "performance": {
+        "averageCadence": 94.9,
+        "sufferScore": 139
+      }
+    },
     {
       "id": 21265566340,
       "name": "Morning Run",
@@ -38,7 +70,7 @@
       "averageHeartRate": 155.2,
       "maxHeartRate": 175,
       "calories": null,
-      "kudos": 0,
+      "kudos": 1,
       "map": {
         "id": "a21265566340",
         "summary_polyline": "`u|lE}msy[b@AVHN?TDdABz@F^J`@BjBXf@NFH@JANE\\KtAAXIv@k@bJMv@EhAEZKHI@KC_Ag@{@k@c@i@]SgAiAe@a@a@g@QGQA_@I]E_ACQBw@Bi@Cg@MS?q@IuA[oAGi@ISIUC}@Wq@MWK{A]o@DWJOb@Yh@WPW@c@G]KOA}@F]Ca@ESI_@EQIWCS@iDe@w@GOEOM_@s@MKCK?ML_@XSt@m@PYDOJ}@FsAJo@@m@HaA@a@LkAAMIGiAKc@BeCt@y@h@e@^OPMFWVKTYHIL}@t@iDlC_@TIVDLV`@FPl@fA`CzE`@p@HVPX`@bADTZ`@@FLVNRxAvCf@v@FRNNDRDf@C`@AhAOrDHdAPp@LZZf@Z`@@Fn@`Ap@h@XHb@Xt@Z|@p@p@r@zBtCPLX`@NJNPtBfB`@Rb@d@`A|@ZPf@^bA|@t@d@LDpATlBBn@Fd@A~@HV?~@DJDp@L\\JlAXxAb@TJ}@UAMBIDCEH@EAD?CBAAAAFECCI@OHUJEDFCDEDEd@GFMBcA]{@Q}@Ym@AUCeAA{COmAC_@EcA[s@a@_A}@y@m@GIWUsAgAo@a@e@a@_@_@s@i@}@kAm@o@KQmA}Ak@i@}Ay@aAa@o@a@o@_AMY_@o@a@}@SmA?a@@UB}AJ_DE_@Oo@CWMSSk@WWM][USc@i@y@K[o@gAc@iAG_@CC@?g@w@a@{@uBcEgAaCyBaECKOWIY@m@R{AFaBDQJiBRqB@k@Ea@@a@HuAJq@@y@Le@@EKKHg@FoABBGz@?HB@ZLh@D`@LxAJHDNTJBJHLDbCX`BXp@FN?v@PvANpARH?JEH??ADCX@hDb@VAlATJ@PAb@Dl@Jh@D^B^E^D\\_@zAsARWDYFIL@JLHB^Hb@Bx@RH?LIP?DFBRAr@@NNf@HHDVl@pALRLLN@RAVBZFbD`@BHBVFBf@D^HdCZp@DfFp@n@BpBNLBJFFXAh@Gf@Ad@KfAHl@AVWxBCHIF_@?kBSSGa@GmBO_Ca@k@C{@Q{@KU?_@IPBHCb@FGBKXGDS@"
