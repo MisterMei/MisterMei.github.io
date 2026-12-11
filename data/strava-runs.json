@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T12:58:01.799Z",
+  "lastUpdated": "2026-12-11T08:52:27.355Z",
   "totals": {
     "allTime": {
       "count": 437,
@@ -8,10 +8,10 @@
       "elevation": 64540.10000000001
     },
     "thisYear": {
-      "count": 208,
-      "distance": 3182.8124000000016,
-      "time": 1099368,
-      "elevation": 30383.199999999997
+      "count": 207,
+      "distance": 3168.447600000002,
+      "time": 1094650,
+      "elevation": 30185.199999999997
     },
     "thisMonth": {
       "count": 20,
@@ -20,10 +20,10 @@
       "elevation": 2827.2
     },
     "thisWeek": {
-      "count": 4,
-      "distance": 74.6566,
-      "time": 25899,
-      "elevation": 858
+      "count": 3,
+      "distance": 63.122,
+      "time": 21933,
+      "elevation": 812
     }
   },
   "recentRuns": [
