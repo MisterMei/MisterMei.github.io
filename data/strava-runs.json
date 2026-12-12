@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T05:05:06.535Z",
+  "lastUpdated": "2026-12-12T21:32:19.023Z",
   "totals": {
     "allTime": {
       "count": 438,
@@ -20,10 +20,10 @@
       "elevation": 2950
     },
     "thisWeek": {
-      "count": 4,
-      "distance": 81.17869999999999,
-      "time": 28597,
-      "elevation": 1055
+      "count": 3,
+      "distance": 38.6783,
+      "time": 13785,
+      "elevation": 545
     }
   },
   "recentRuns": [
