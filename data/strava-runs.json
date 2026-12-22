@@ -1,32 +1,64 @@
 {
-  "lastUpdated": "2026-12-22T13:28:49.193Z",
+  "lastUpdated": "2026-12-22T22:44:02.514Z",
   "totals": {
     "allTime": {
-      "count": 445,
-      "distance": 6430.660200000005,
-      "time": 2222358,
-      "elevation": 66196.09999999999
+      "count": 446,
+      "distance": 6442.734900000005,
+      "time": 2226312,
+      "elevation": 66327.09999999999
     },
     "thisYear": {
-      "count": 209,
-      "distance": 3178.3531000000025,
-      "time": 1099308,
-      "elevation": 30417.199999999997
+      "count": 210,
+      "distance": 3190.4278000000027,
+      "time": 1103262,
+      "elevation": 30548.199999999997
     },
     "thisMonth": {
-      "count": 18,
-      "distance": 260.68940000000003,
-      "time": 91558,
-      "elevation": 3221
+      "count": 19,
+      "distance": 272.7641,
+      "time": 95512,
+      "elevation": 3352
     },
     "thisWeek": {
       "count": 6,
-      "distance": 80.6721,
-      "time": 27701,
-      "elevation": 1180
+      "distance": 86.23930000000001,
+      "time": 29474,
+      "elevation": 1218
     }
   },
   "recentRuns": [
+    {
+      "id": 21436756568,
+      "name": "晨间跑步",
+      "date": "2026-12-22T20:25:43Z",
+      "distance": 12.07,
+      "time": 3954,
+      "pace": 327.46155183979727,
+      "elevation": 131,
+      "averageHeartRate": 167.6,
+      "maxHeartRate": 181,
+      "calories": null,
+      "kudos": 0,
+      "map": {
+        "id": "a21436756568",
+        "summary_polyline": "xq|lE}nsy[`@FN?r@Nf@BPD\\@^LfBN|AXfAJl@NJH@LKhAEvASbCWjEUxBEnAGVKHKBQGkAu@a@SWWQYiA_Ae@k@aA_Am@MoBQQBcA@c@Ec@KwBU_@KYCy@?oAYaCu@y@Oa@Ey@DQDi@hAQPQDiAKe@KWDo@@y@M[?m@OQ?WGi@C}@M}@Su@KOMa@{@IGGKASJQtAaAR_@JgA?MHiANwA?WDy@RaBCMIGKCm@Gg@?[DwBp@{@j@i@j@WNe@b@YPWXyAjAuAlA}@j@KJCTT^Zp@|@`Bp@xA`AhBfCvFNR`@t@HLFBHTHLLFHLZfAHLJJBLDt@ClBEd@CtB@h@Bd@Rv@Th@l@dA^d@NXl@d@TJL@@BHBVRx@^ZTjAhAzBpCd@h@D@BFLJLPz@l@b@h@j@^jA~@b@b@h@^zAlAp@b@`AXh@HvBH|A@n@DX?PGD?NJn@Hl@NrCz@v@Xs@Q}Ag@cCm@[Cs@?WC_@?qDQ[@cAMu@S_@Qk@c@a@g@a@_@[SeAcAi@_@UKKO{@m@aA}@MGo@w@OWa@a@m@{@{A_Bu@i@g@OkAk@s@i@k@y@ISc@u@]s@Kc@Ei@?cBJmFYyAIGOa@[]K[g@c@_BwCY}@_@eAm@eAuAyCM[{@qAu@yAWm@e@aA]}@KMKWKKISIMIe@EK[c@IQIGKQ}AuCyAsBY[s@_ASUo@_As@w@c@s@OQQa@AQSMi@i@Q[a@e@_@m@YYIOi@m@_Am@w@_@i@QkB_@YKoA[}C{@gAW{@K_@OeCk@kBUkAW_Ba@WKiB_@IGsEmAaBYeA]yDcA_@GyAe@q@Qi@KoEuAoAQu@Jk@@MDABZETATIb@IxAPjAZ|@Zl@Ln@Tl@LnBj@jB`@fA\\jBb@j@RbARvA`@|A\\PHlATfA\\rCp@fD^xBn@lEbApA`@TBNHf@FLHdAXfAVnAd@~@r@f@f@x@bAd@v@x@dAh@v@DHJHz@jAPZbBzBh@p@jCtD`@r@b@`APN^r@Jd@Rh@tAjCPb@RGp@k@PSJGv@k@VWtBwAl@g@dBqAf@W~@]z@Ub@G~@El@DNGZ?B@DFNDfIdAzBRdHfA"
+      },
+      "dateLocal": "2026-12-23T07:25:43Z",
+      "timezone": "(GMT+10:00) Australia/Sydney",
+      "elapsedTime": 3988,
+      "averageSpeed": 10.99,
+      "maxSpeed": 17.21,
+      "elevationDetail": {
+        "gain": 131,
+        "loss": 0,
+        "high": 177,
+        "low": 133
+      },
+      "performance": {
+        "averageCadence": 93.5,
+        "sufferScore": 145
+      }
+    },
     {
       "id": 21424873784,
       "name": "晨间跑步",
